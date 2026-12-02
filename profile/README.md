@@ -7,4 +7,5 @@ Stigmi Security is a security group that participates in vulnerability disclosur
 ## Our socials
 
 https://stigmi-security.github.io/
+
 https://dev.to/StigmiSecurity
